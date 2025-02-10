@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 63 102.59">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+        stroke: #000;
+        stroke-miterlimit: 10;
+        stroke-width: 3px;
+      }
+    </style>
+  </defs>
+  <g id="access-controle">
+    <rect class="cls-1" x="1.5" y="31.09" width="60" height="70" rx="4.26" ry="4.26"/>
+    <rect class="cls-1" x="21.5" y="21.09" width="19" height="10"/>
+    <path class="cls-1" d="M30,69.09h3c10.21,0,18.5,8.29,18.5,18.5v1.5H11.5v-1.5c0-10.21,8.29-18.5,18.5-18.5Z"/>
+    <ellipse class="cls-1" cx="31.5" cy="53.09" rx="9" ry="10"/>
+    <line class="cls-1" x1="1.5" y1="1.09" x2="22.5" y2="23.09"/>
+    <line class="cls-1" x1="61.5" y1="1.09" x2="40.5" y2="21.09"/>
+  </g>
+</svg>
