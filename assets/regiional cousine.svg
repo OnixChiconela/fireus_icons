@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 63.4 83.46">
+  <defs>
+    <style>
+      .cls-1 {
+        stroke-linecap: square;
+      }
+
+      .cls-1, .cls-2 {
+        fill: none;
+        stroke: #000;
+        stroke-miterlimit: 10;
+        stroke-width: 3px;
+      }
+
+      .cls-2 {
+        stroke-linecap: round;
+      }
+    </style>
+  </defs>
+  <g id="regiional_cousine" data-name="regiional cousine">
+    <path class="cls-1" d="M52.96,52.96c-5.41,5.31-12.82,9-21,9-.07,0-.14,0-.21-.01-16.47-.1-29.79-13.49-29.79-29.99,0-8.15,3.72-15.59,9-21"/>
+    <path class="cls-2" d="M32.01,81.7c2.44-2.52,3.94-5.96,3.94-9.74s-1.57-7.37-4.1-9.9"/>
+    <path class="cls-2" d="M48.66,17.64c3.68,4.29,5.42,9.58,5.3,14.8-.15,6.03-2.74,11.98-7.69,16.22s-11.22,5.89-17.2,5.12c-5.18-.68-10.14-3.21-13.82-7.5-3.83-4.46-5.55-10.01-5.27-15.43.3-5.81,2.89-11.5,7.66-15.59,4.77-4.09,10.78-5.78,16.58-5.19,5.4.56,10.62,3.11,14.45,7.57Z"/>
+    <line class="cls-2" x1="15.25" y1="46.27" x2="47.9" y2="18.29"/>
+    <line class="cls-2" x1="11.96" y1="81.96" x2="51.96" y2="81.96"/>
+    <line class="cls-2" x1="53.96" y1="53.96" x2="61.9" y2="61.9"/>
+    <polyline class="cls-2" points="1.5 1.5 8.96 8.96 9.96 9.96"/>
+    <ellipse class="cls-2" cx="31.96" cy="31.96" rx="8" ry="22" transform="translate(-13.1 28.49) rotate(-40.6)"/>
+  </g>
+</svg>

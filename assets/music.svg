@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 79 91.27">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+        stroke: #000;
+        stroke-miterlimit: 10;
+        stroke-width: 3px;
+      }
+    </style>
+  </defs>
+  <g id="music">
+    <polyline class="cls-1" points="17.5 82.27 17.5 11.77 77.5 1.77 77.5 72.27"/>
+    <circle class="cls-1" cx="9.5" cy="81.77" r="8"/>
+    <circle class="cls-1" cx="69.5" cy="71.77" r="8"/>
+    <line class="cls-1" x1="17.5" y1="31.77" x2="77.5" y2="21.77"/>
+  </g>
+</svg>

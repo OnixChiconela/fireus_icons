@@ -1,38 +1,36 @@
 {
-  "name": "fireusicons",
-  "version": "1.0.0",
-  "main": "lib/index.js",
-  "types": "lib/index.d.ts",
-  "react-native": "lib/index.native.js",
-  "peerDependencies": {
-    "react": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0",
-    "react-native": "^0.64.0",
-    "react-native-svg": "^12.0.0"
-  },
-  "devDependencies": {
-    "@types/react": "^18.3.18",
-    "@types/react-native": "^0.72.8",
-    "tsdx": "^0.14.1",
-    "tsup": "^8.3.6",
-    "typescript": "^5.7.3"
-  },
-  "scripts": {
-    "build": "tsup src/index.ts --format cjs,esm --dts",
-    "prepare": "npm run build"
-  },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/OnixChiconela/fireusicons.git"
-  },
-  "keywords": [
-    "icons",
-    "react",
-    "react-native",
-    "svg",
-    "typescript"
-  ],
-  "license": "MIT",
-  "bugs": {
-    "url": "https://github.com/OnixChiconela/fireusicons/issues"
-  }
+    "name": "@fireus/icons",
+    "version": "1.0.0",
+    "description": "fireus react icons",
+    "keywords": [
+        "React",
+        "SVG",
+        "Icons"
+    ],
+    "module": "dist/index.esm.js",
+    "types": "dist/index.d.ts",
+    "files": [
+        "dist"
+    ],
+   "scripts": {
+        "prebuild": "rimraf src && rimraf dist",
+        "build": "npm run svgr && npm run generate-index && rollup -c",
+        "svgr": "svgr --icon --title-prop --replace-attr-values '#000=currentColor' -d src assets",
+        "generate-index": "node scripts/generateIndex.js"
+    },
+    "author": "Jose Chiconela",
+    "license": "FRJSC",
+    "devDependencies": {
+        "@babel/plugin-transform-runtime": "^7.26.8",
+        "@babel/preset-env": "^7.26.8",
+        "@babel/preset-react": "^7.26.3",
+        "@rollup/plugin-babel": "^6.0.4",
+        "@svgr/cli": "^8.1.0",
+        "rimraf": "^6.0.1",
+        "rollup": "^4.34.6",
+        "rollup-plugin-filesize": "^10.0.0"
+    },
+    "dependencies": {
+        "@babel/runtime": "^7.26.7"
+    }
 }

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 102 83">
+  <defs>
+    <style>
+      .cls-1, .cls-2 {
+        fill: none;
+        stroke: #000;
+        stroke-linejoin: round;
+        stroke-width: 3px;
+      }
+
+      .cls-2 {
+        stroke-linecap: round;
+      }
+    </style>
+  </defs>
+  <g id="BBQ_Smokehouse" data-name="BBQ-Smokehouse">
+    <path class="cls-1" d="M81.5,15.64v30.72c0,1.79-1.12,3.3-2.71,3.88-.44.17-.93.26-1.43.26H25.64c-2.24,0-4.06-1.77-4.13-4-.01-.05-.01-.09-.01-.14V15.64c0-2.29,1.85-4.14,4.14-4.14h51.72c2.29,0,4.14,1.85,4.14,4.14Z"/>
+    <path class="cls-1" d="M100.5,45.5v10.5c0,1.93-1.57,3.5-3.5,3.5h-26.5v-9h6.86c.5,0,.99-.09,1.43-.26,1.59-.58,2.71-2.09,2.71-3.88v-4.36h15.5c1.93,0,3.5,1.57,3.5,3.5Z"/>
+    <path class="cls-1" d="M36,1.5h0c2.48,0,4.5,2.02,4.5,4.5v5.5h-9v-5.5c0-2.48,2.02-4.5,4.5-4.5Z"/>
+    <line class="cls-1" x1="31.5" y1="50.5" x2="31.5" y2="82.5"/>
+    <line class="cls-1" x1="70.5" y1="50.5" x2="70.5" y2="82.5"/>
+    <line class="cls-1" x1="31.5" y1="71.5" x2="70.5" y2="71.5"/>
+    <circle class="cls-1" cx="35.5" cy="21.5" r="4"/>
+    <circle class="cls-1" cx="51.5" cy="21.5" r="4"/>
+    <circle class="cls-1" cx="66.5" cy="21.5" r="4"/>
+    <line class="cls-2" x1="35.5" y1="35.5" x2="66.5" y2="35.5"/>
+    <line class="cls-1" x1="81.5" y1="41.5" x2="20.5" y2="41.5"/>
+    <line class="cls-1" x1="81.5" y1="47.5" x2="99.5" y2="47.5"/>
+    <line class="cls-2" x1="91.03" y1="41.2" x2="91.03" y2="39"/>
+    <line class="cls-2" x1="96.03" y1="41.2" x2="96.03" y2="39"/>
+    <line class="cls-2" x1="86.03" y1="41.2" x2="86.03" y2="39"/>
+    <path class="cls-2" d="M21.51,46.5H3.34c-1.02,0-1.84-.82-1.84-1.84v-1.31c0-1.02.82-1.84,1.84-1.84h18.16v4.86s0,.09.01.14Z"/>
+    <line class="cls-2" x1="26.5" y1="81.5" x2="35.5" y2="81.5"/>
+    <line class="cls-2" x1="66.5" y1="81.5" x2="75.5" y2="81.5"/>
+  </g>
+</svg>

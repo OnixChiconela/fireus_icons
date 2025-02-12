@@ -1,0 +1,119 @@
+
+SVGr
+-- npm i @svgr/cli rimraf --save-dev
+
+npm run svgr (vai pegar nossos icons e  transformar em arquivos js criara tambem um index com valores a serem exportados)
+
+
+Rollup
+npm install @rollup/plugin-babel rollup --save-dev
+
+---config rollup---> 
+rollup.config.js
+
+import {babel} from '@rollup/plugin-babel
+
+
+
+export default config
+
+npm i --save-dev @babel/plugin-transform-runtime
+npm i --save @babel/runtime
+npm i --save-dev @babel/preset-env @babel/preset-react
+
+npm i rollup-plugin-filesize -D
+
+npm run build
+
+if all ok
+
+npm pack url/do/pacote
+then install the pack in my project
+
+node generate-dts.js
+
+
+---------------------
+declare module '@fireus/icons' {
+  import * as React from 'react';
+
+  export interface IconProps extends React.SVGProps<SVGSVGElement> {
+    title?: string;
+    titleId?: string;
+    size?: number;
+    color?: string; 
+  }
+
+  export const AccessControle: React.FC<IconProps>;
+  export const AddReus: React.FC<IconProps>;
+  export const AddTable: React.FC<IconProps>;
+  export const African: React.FC<IconProps>;
+  export const AllowedSmoke: React.FC<IconProps>;
+  export const Bakery: React.FC<IconProps>;
+  export const Bbq: React.FC<IconProps>;
+  export const BbqSmokehouse: React.FC<IconProps>;
+  export const BeachAccess: React.FC<IconProps>;
+  export const Brazilian: React.FC<IconProps>;
+  export const BreakfastFocused: React.FC<IconProps>;
+  export const Brunch: React.FC<IconProps>;
+  export const Buffet: React.FC<IconProps>;
+  export const BurgerJoint: React.FC<IconProps>;
+  export const CarbonMonoxideAlarm: React.FC<IconProps>;
+  export const CasualDining: React.FC<IconProps>;
+  export const Chinese: React.FC<IconProps>;
+  export const CoffeeShop: React.FC<IconProps>;
+  export const Creperie: React.FC<IconProps>;
+  export const Cuban: React.FC<IconProps>;
+  export const Delivery: React.FC<IconProps>;
+  export const DessertBar: React.FC<IconProps>;
+  export const DontSmoke: React.FC<IconProps>;
+  export const DonutShop: React.FC<IconProps>;
+  export const EmergencyExit: React.FC<IconProps>;
+  export const FarmToTable: React.FC<IconProps>;
+  export const FineDining: React.FC<IconProps>;
+  export const FireExtinguer: React.FC<IconProps>;
+  export const FishAndChips: React.FC<IconProps>;
+  export const FoodTruck: React.FC<IconProps>;
+  export const French: React.FC<IconProps>;
+  export const Gastropub: React.FC<IconProps>;
+  export const GrillBar: React.FC<IconProps>;
+  export const Indian: React.FC<IconProps>;
+  export const Italian: React.FC<IconProps>;
+  export const KidsSpace: React.FC<IconProps>;
+  export const Mediterranean: React.FC<IconProps>;
+  export const MiddleEast: React.FC<IconProps>;
+  export const Music: React.FC<IconProps>;
+  export const MyReus: React.FC<IconProps>;
+  export const Organic: React.FC<IconProps>;
+  export const OutFresco: React.FC<IconProps>;
+  export const OwnParking: React.FC<IconProps>;
+  export const PaidParking: React.FC<IconProps>;
+  export const PancakeHouse: React.FC<IconProps>;
+  export const Payout: React.FC<IconProps>;
+  export const Peruvian: React.FC<IconProps>;
+  export const PizzaPasta: React.FC<IconProps>;
+  export const Pizzaria: React.FC<IconProps>;
+  export const RamenShop: React.FC<IconProps>;
+  export const RegiionalCousine: React.FC<IconProps>;
+  export const Reservations: React.FC<IconProps>;
+  export const Rules: React.FC<IconProps>;
+  export const SandwichShop: React.FC<IconProps>;
+  export const SeaFood: React.FC<IconProps>;
+  export const SecurityCamera: React.FC<IconProps>;
+  export const SecurityLight: React.FC<IconProps>;
+  export const SmokeAlarm: React.FC<IconProps>;
+  export const SmoothieBar: React.FC<IconProps>;
+  export const Spanish: React.FC<IconProps>;
+  export const Steakhouse: React.FC<IconProps>;
+  export const StreetFood: React.FC<IconProps>;
+  export const SushiBar: React.FC<IconProps>;
+  export const Tables: React.FC<IconProps>;
+  export const TacoStand: React.FC<IconProps>;
+  export const Tapas: React.FC<IconProps>;
+  export const Thai: React.FC<IconProps>;
+  export const VegetarianVegan: React.FC<IconProps>;
+  export const Views: React.FC<IconProps>;
+  export const Wings: React.FC<IconProps>;  
+
+  export default {};
+}

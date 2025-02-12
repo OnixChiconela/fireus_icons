@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 91.5 73.57">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+        stroke: #000;
+        stroke-miterlimit: 10;
+        stroke-width: 3px;
+      }
+    </style>
+  </defs>
+  <g id="security-camera">
+    <path class="cls-1" d="M67.31,4.94v37.26c0,.76-.7,1.37-1.55,1.37h-33.35c-.77,0-1.39-.5-1.53-1.16-.62-2.75-3.38-4.84-6.68-4.84s-6.06,2.08-6.68,4.84c-.15.66-.77,1.16-1.53,1.16H3.05c-.86,0-1.55-.61-1.55-1.37V4.94c0-.76.7-1.37,1.55-1.37h62.7c.86,0,1.55.61,1.55,1.37Z"/>
+    <ellipse class="cls-1" cx="24.19" cy="43.57" rx="6.81" ry="6"/>
+    <path class="cls-1" d="M24.19,49.57v8.46c0,3.06-2.81,5.54-6.29,5.54H1.5v-9.54"/>
+    <line class="cls-1" x1="1.5" y1="63.57" x2="1.5" y2="73.57"/>
+    <rect class="cls-1" x="67.31" y="13.57" width="12.48" height="20"/>
+    <polygon class="cls-1" points="90 43.57 79.79 33.57 79.79 13.57 90 3.57 90 43.57"/>
+    <rect class="cls-1" x="7.17" y="9.57" width="17.02" height="6" rx=".83" ry=".83"/>
+  </g>
+</svg>

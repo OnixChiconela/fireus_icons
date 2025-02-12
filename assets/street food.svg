@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80.02 79">
+  <defs>
+    <style>
+      .cls-1, .cls-2, .cls-3 {
+        stroke: #000;
+        stroke-miterlimit: 10;
+        stroke-width: 3px;
+      }
+
+      .cls-1, .cls-3 {
+        fill: none;
+      }
+
+      .cls-2 {
+        fill: #fff;
+      }
+
+      .cls-3 {
+        stroke-linecap: round;
+      }
+    </style>
+  </defs>
+  <g id="street_food" data-name="street food">
+    <path class="cls-1" d="M70.8,71.5H8.76c-4.01,0-7.26-3.25-7.26-7.26v-16.02c0-3.71,3.01-6.72,6.72-6.72h58.44c2.89,0,5.46,1.85,6.38,4.59l5.09,15.26c1.66,4.99-2.05,10.15-7.31,10.15Z"/>
+    <line class="cls-1" x1="11.5" y1="40.5" x2="11.5" y2="11.5"/>
+    <line class="cls-1" x1="60.88" y1="40.8" x2="60.88" y2="11.8"/>
+    <rect class="cls-1" x="1.5" y="1.5" width="70" height="11" rx="5.38" ry="5.38"/>
+    <circle class="cls-1" cx="16.5" cy="71.5" r="6"/>
+    <line class="cls-1" x1="16.5" y1="77.5" x2="16.5" y2="65.5"/>
+    <circle class="cls-1" cx="70.5" cy="72.5" r="2"/>
+    <line class="cls-3" x1="41.5" y1="45.5" x2="61.5" y2="45.5"/>
+    <line class="cls-3" x1="68" y1="58.5" x2="76.5" y2="58.5"/>
+    <line class="cls-3" x1="68" y1="53.5" x2="75" y2="53.5"/>
+    <line class="cls-3" x1="68" y1="63.5" x2="78" y2="63.5"/>
+    <rect class="cls-1" x="42.5" y="28.5" width="18" height="12"/>
+    <path class="cls-2" d="M9,31.5h0c.83,0,1.5.67,1.5,1.5v7.5h-3v-7.5c0-.83.67-1.5,1.5-1.5Z"/>
+  </g>
+</svg>

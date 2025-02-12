@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 88.97 83">
+  <defs>
+    <style>
+      .cls-1, .cls-2, .cls-3 {
+        stroke: #000;
+        stroke-miterlimit: 10;
+        stroke-width: 3px;
+      }
+
+      .cls-2, .cls-3 {
+        fill: none;
+      }
+
+      .cls-4 {
+        font-family: MontserratRoman-Black, Montserrat;
+        font-size: 12px;
+        font-variation-settings: 'wght' 900;
+        font-weight: 800;
+      }
+
+      .cls-3 {
+        stroke-linecap: round;
+      }
+    </style>
+  </defs>
+  <g id="own-parking">
+    <path class="cls-2" d="M7.47,51.5h50v18.18c0,1-.82,1.82-1.82,1.82H9.29c-1,0-1.82-.82-1.82-1.82v-18.18h0Z"/>
+    <path class="cls-2" d="M54.78,51.5H10.01c-.74,0-1.26-.74-1-1.44l6.21-16.86c.15-.42.56-.7,1-.7h30.58c.41,0,.79.24.97.61l7.99,16.86c.34.71-.18,1.53-.97,1.53Z"/>
+    <path class="cls-2" d="M7.47,71.5h10v6.66c0,1.84-1.5,3.34-3.34,3.34h-3.32c-1.84,0-3.34-1.5-3.34-3.34v-6.66h0Z"/>
+    <path class="cls-2" d="M47.47,71.5h10v6.66c0,1.84-1.5,3.34-3.34,3.34h-3.32c-1.84,0-3.34-1.5-3.34-3.34v-6.66h0Z"/>
+    <ellipse class="cls-1" cx="60.47" cy="47.77" rx="2.99" ry="1.74" transform="translate(-5.78 8.4) rotate(-7.58)"/>
+    <ellipse class="cls-1" cx="4.47" cy="47.77" rx="1.74" ry="2.99" transform="translate(-43.47 45.9) rotate(-82.42)"/>
+    <rect class="cls-1" x="12.47" y="57.5" width="5" height="2"/>
+    <rect class="cls-1" x="47.47" y="57.5" width="5" height="2"/>
+    <rect class="cls-1" x="24.47" y="57.5" width="16" height="2"/>
+    <circle class="cls-1" cx="14.47" cy="66.5" r="1"/>
+    <circle class="cls-1" cx="50.47" cy="66.5" r="1"/>
+    <circle class="cls-2" cx="22.47" cy="31.5" r="1"/>
+    <circle class="cls-2" cx="32.47" cy="31.5" r="1"/>
+    <circle class="cls-2" cx="42.47" cy="31.5" r="1"/>
+    <line class="cls-3" x1="77.47" y1="81.5" x2="77.47" y2="21.5"/>
+    <circle class="cls-2" cx="77.47" cy="11.5" r="10"/>
+    <text class="cls-4" transform="translate(73.49 15.96)"><tspan x="0" y="0">P</tspan></text>
+  </g>
+</svg>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 82 73.19">
+  <defs>
+    <style>
+      .cls-1 {
+        stroke-width: 0px;
+      }
+
+      .cls-2 {
+        fill: none;
+        stroke: #000;
+        stroke-linecap: round;
+        stroke-miterlimit: 10;
+        stroke-width: 3px;
+      }
+    </style>
+  </defs>
+  <g id="switch-role">
+    <g>
+      <path class="cls-2" d="M80.5,15.88v32.44c0,10.37-10.89,18.78-24.32,18.78H12.09"/>
+      <polygon class="cls-1" points="1.5 67.1 16.42 61 12.88 67.1 16.42 73.19 1.5 67.1"/>
+    </g>
+    <g>
+      <path class="cls-2" d="M1.5,55.88v-31C1.5,14.5,12.39,6.1,25.82,6.1h44.09"/>
+      <polygon class="cls-1" points="80.5 6.1 65.58 12.19 69.12 6.1 65.58 0 80.5 6.1"/>
+    </g>
+  </g>
+</svg>

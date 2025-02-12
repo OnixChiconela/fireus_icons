@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 83.06 51.36">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+        stroke: #000;
+        stroke-miterlimit: 10;
+        stroke-width: 3px;
+      }
+    </style>
+  </defs>
+  <g id="tables">
+    <path class="cls-1" d="M81.56,10.86v25c0,2.76-2.24,5-5,5H6.56c-2.76,0-5-2.24-5-5V10.86h80Z"/>
+    <rect class="cls-1" x="11.56" y="40.86" width="9" height="9"/>
+    <rect class="cls-1" x="61.56" y="40.86" width="9" height="9"/>
+    <line class="cls-1" x1="1.56" y1="30.86" x2="81.56" y2="30.86"/>
+    <line class="cls-1" y1="26.93" x2="80" y2="26.93"/>
+    <polygon class="cls-1" points="52.14 1.5 47.46 10.86 37.96 10.86 33.28 1.5 52.14 1.5"/>
+  </g>
+</svg>

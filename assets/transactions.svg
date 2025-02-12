@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 84.23 83.99">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+        stroke: #000;
+        stroke-miterlimit: 10;
+        stroke-width: 3px;
+      }
+    </style>
+  </defs>
+  <g id="transactions">
+    <path class="cls-1" d="M82.08,82.49H2.08l4.1-12.31c3.9-11.71,5.9-23.98,5.9-36.33V2.49l9.5,5,9.96-5,10.12,5,9.8-5,10.2,5,9.42-5v29.6c0,13.49,2.38,26.88,7.02,39.55l3.98,10.85Z"/>
+    <line class="cls-1" x1="22.08" y1="22.49" x2="62.08" y2="22.49"/>
+    <line class="cls-1" x1="22.08" y1="32.49" x2="62.08" y2="32.49"/>
+    <line class="cls-1" x1="22.08" y1="42.49" x2="52.08" y2="42.49"/>
+    <line class="cls-1" x1="22.08" y1="52.49" x2="52.08" y2="52.49"/>
+  </g>
+</svg>

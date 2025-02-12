@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 74 93.5">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+        stroke: #000;
+        stroke-linecap: round;
+        stroke-miterlimit: 10;
+        stroke-width: 3px;
+      }
+    </style>
+  </defs>
+  <g id="paid-parking">
+    <path class="cls-1" d="M72.5,36.21c0,10.54-4.8,30.48-12.39,46.28H13.89C6.3,66.69,1.5,46.75,1.5,36.21,1.5,17.04,17.39,1.5,37,1.5s35.5,15.54,35.5,34.71Z"/>
+    <path class="cls-1" d="M62.7,37.7H10.42c1.45-15.53,12.6-27.6,26.14-27.6s24.69,12.07,26.14,27.6Z"/>
+    <line class="cls-1" x1="37" y1="37.7" x2="28.23" y2="20.51"/>
+    <ellipse class="cls-1" cx="37" cy="60.32" rx="7.89" ry="8.15"/>
+    <line class="cls-1" x1="37" y1="82.95" x2="37" y2="92"/>
+  </g>
+</svg>

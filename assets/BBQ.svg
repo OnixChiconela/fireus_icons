@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 92 75.5">
+  <defs>
+    <style>
+      .cls-1, .cls-2 {
+        fill: none;
+        stroke: #000;
+        stroke-miterlimit: 10;
+        stroke-width: 3px;
+      }
+
+      .cls-2 {
+        stroke-linecap: round;
+      }
+    </style>
+  </defs>
+  <g id="BBQ">
+    <line class="cls-2" x1="31" y1="50.5" x2="23.5" y2="73"/>
+    <line class="cls-2" x1="62" y1="50.5" x2="68.5" y2="74"/>
+    <line class="cls-2" x1="46" y1="54.5" x2="46" y2="71"/>
+    <path class="cls-2" d="M26,2.49c4.41,3.18,5.69,6.27,6,8.56.34,2.44-.45,3.76,0,6.11.69,3.64,3.59,5.94,6,7.34"/>
+    <path class="cls-2" d="M38.35,1.5c4.41,3.18,5.69,6.27,6,8.56.34,2.44-.45,3.76,0,6.11.69,3.64,3.59,5.94,6,7.34"/>
+    <path class="cls-2" d="M50.35,1.5c4.41,3.18,5.69,6.27,6,8.56.34,2.44-.45,3.76,0,6.11.69,3.64,3.59,5.94,6,7.34"/>
+    <path class="cls-1" d="M86,14.5h0c0,21.17-17.16,38.33-38.33,38.33h-3.33c-21.17,0-38.33-17.16-38.33-38.33h0"/>
+    <line class="cls-1" x1="26.5" y1="64" x2="65.5" y2="64"/>
+    <line class="cls-1" x1="7.67" y1="24.84" y2="24.84"/>
+    <line class="cls-1" x1="92" y1="24.84" x2="84.33" y2="24.84"/>
+    <line class="cls-1" x1="4" y1="15" x2="31" y2="15"/>
+    <line class="cls-1" x1="88" y1="15" x2="56.5" y2="15"/>
+  </g>
+</svg>

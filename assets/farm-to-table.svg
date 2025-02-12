@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 84.8 84.24">
+  <defs>
+    <style>
+      .cls-1, .cls-2 {
+        fill: none;
+        stroke: #000;
+        stroke-miterlimit: 10;
+        stroke-width: 3px;
+      }
+
+      .cls-2 {
+        stroke-linecap: round;
+      }
+    </style>
+  </defs>
+  <g id="farm_to_table" data-name="farm to table">
+    <line class="cls-1" x1="15.61" y1="42.74" x2="44.8" y2="61.5"/>
+    <polyline class="cls-1" points="44.61 41.74 30.05 51.33 15.15 61.27"/>
+    <line class="cls-1" x1="14.8" y1="61.5" x2="36.83" y2="82.52"/>
+    <line class="cls-1" x1="24.8" y1="61.5" x2="46.83" y2="82.52"/>
+    <line class="cls-1" x1="34.8" y1="61.5" x2="56.83" y2="82.52"/>
+    <line class="cls-1" x1="44.8" y1="71.5" x2="84.8" y2="71.5"/>
+    <line class="cls-1" x1="4.8" y1="61.5" x2="25.83" y2="82.52"/>
+    <line class="cls-1" x1="84.8" y1="61.5" x2="74.8" y2="61.5"/>
+    <path class="cls-1" d="M74.8,11.29v50.21h-19V11c0-5.71,5.03-10.24,10.9-9.4,4.72.67,8.1,4.93,8.1,9.69Z"/>
+    <line class="cls-1" x1="17.33" y1="83.02" x2="1.8" y2="68.5"/>
+    <line class="cls-1" x1="1.8" y1="60.24" x2="1.8" y2="84.24"/>
+    <path class="cls-2" d="M4.8,36l.05,25.5h9.95l.35-.23v-16.63c0-1.73,1.41-3.14,3.14-3.14h23.37c1.73,0,3.14,1.41,3.14,3.14v16.86h10.95M55.8,36.5l-26-15L1.5,37.67M29.57,32.87c-1.71,0-3.09-1.33-3.09-2.97s1.38-2.97,3.09-2.97,3.08,1.33,3.08,2.97-1.38,2.97-3.08,2.97Z"/>
+    <line class="cls-1" x1="14.8" y1="61.5" x2="44.8" y2="61.5"/>
+    <line class="cls-2" x1="4.8" y1="36.5" x2="4.8" y2="27.5"/>
+    <line class="cls-1" x1="1.61" y1="82.74" x2="84.61" y2="82.74"/>
+  </g>
+</svg>
