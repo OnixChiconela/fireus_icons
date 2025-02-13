@@ -10,7 +10,7 @@ const iconFiles = fs.readdirSync(iconsDir).filter(file => file.endsWith('.js') &
 
 // Gera o conteúdo do index.d.ts
 const dtsContent = [
-  'declare module \'@fireus/icons\' {', // Abertura do módulo
+  'declare module \'@onixchiconela/fireus_icons\' {', // Abertura do módulo
   ...iconFiles.map(file => {
     const iconName = path.basename(file, '.js'); // Remove a extensão .js para obter o nome do ícone
     return `  export { default as Svg${capitalize(iconName)} } from './${iconName}';`; // Exporta com o nome correto

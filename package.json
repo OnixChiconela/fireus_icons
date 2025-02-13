@@ -1,6 +1,6 @@
 {
-    "name": "@fireus/icons",
-    "version": "1.0.0",
+    "name": "@onixchiconela/fireus_icons",
+    "version": "1.0.2",
     "description": "fireus react icons",
     "keywords": [
         "React",
@@ -8,6 +8,8 @@
         "Icons"
     ],
     "module": "dist/index.esm.js",
+    "main": "dist/index.esm.js",
+
     "types": "dist/index.d.ts",
     "files": [
         "dist"
@@ -32,5 +34,9 @@
     },
     "dependencies": {
         "@babel/runtime": "^7.26.7"
-    }
+    },
+    "exports": {
+        "import": "./dist/index.esm.js",
+        "types": "./dist/index.d.ts"
+      }
 }

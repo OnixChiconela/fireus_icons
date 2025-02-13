@@ -1,4 +1,4 @@
-declare module '@fireus/icons' {
+declare module '@onixchiconela/fireus_icons' {
   import * as React from 'react';
 
   export interface IconProps extends React.SVGProps<SVGSVGElement> {
